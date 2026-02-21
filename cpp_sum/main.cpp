@@ -9,7 +9,7 @@ int main() {
 
     std::cout<<"Enter second number: "<<std::endl;
     std::cin >> y;
-    5
+
     result = x + y;
     std::cout << result << std::endl;
 
