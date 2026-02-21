@@ -1,0 +1,3 @@
+/home/shoko/CLionProjects/cpp_learning/cpp_sum/cmake-build-debug/CMakeFiles/cpp_sum.dir
+/home/shoko/CLionProjects/cpp_learning/cpp_sum/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/shoko/CLionProjects/cpp_learning/cpp_sum/cmake-build-debug/CMakeFiles/rebuild_cache.dir
